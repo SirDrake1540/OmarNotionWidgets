@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Life Areas</title>
+<style>
+:root{color-scheme:light dark;--ink:#347653;--line:#72a98b;--background:#f6faf7;--muted:#54816a;--hover:#edf5ee}
+@media(prefers-color-scheme:dark){:root{--ink:#80bc98;--line:#548a68;--background:#191919;--muted:#9dbda7;--hover:#202d24}}
+*{box-sizing:border-box}body{margin:0;padding:10px;background:transparent;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+nav{max-width:900px;margin:auto}h1{margin:0 0 14px;font-size:11px;letter-spacing:2.6px;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:174px;padding:20px 10px 16px;border:3px solid var(--line);border-radius:17px;color:inherit;text-decoration:none;background:var(--background);transition:transform .18s,background .18s,border-color .18s}
+.tile::before{content:"";position:absolute;inset:4px;border:1px solid var(--line);border-radius:10px;pointer-events:none}
+.tile:hover{transform:translateY(-3px);background:var(--hover);border-color:var(--ink)}.tile:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+svg{width:58px;height:58px;margin-bottom:14px;fill:currentColor;flex:none}
+.name{font-size:16px;font-weight:700;line-height:1.2;text-align:center;padding-bottom:7px;width:100%;border-bottom:1px solid var(--line)}
+.sub{font-size:10px;line-height:1.4;margin-top:7px;text-align:center;color:var(--muted)}
+@media(max-width:440px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{min-height:160px}.name{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+</style></head><body><nav aria-label="Life Areas"><h1>Life Areas</h1><div class="grid">
+<a class="tile" href="notion://www.notion.so/43034abc145080139f5ec57a3a463ffb" target="_blank" rel="noopener" aria-label="Open Education in Notion"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 24 32 10l27 14-27 14L5 24Z"/><path d="M16 32v14c10 9 22 9 32 0V32l-16 8-16-8ZM57 29v17h4V27Z"/></svg><span class="name">Education</span><span class="sub">Study &amp; knowledge</span></a>
+<a class="tile" href="notion://www.notion.so/43034abc145080f88c0cf68acf4d0e70" target="_blank" rel="noopener" aria-label="Open Business in Notion"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M25 12h14a7 7 0 0 1 7 7v3h10a4 4 0 0 1 4 4v9a74 74 0 0 1-24 6v-5h-8v5a74 74 0 0 1-24-6v-9a4 4 0 0 1 4-4h10v-3a7 7 0 0 1 7-7Zm0 7v3h14v-3H25ZM5 40a79 79 0 0 0 23 6v4h8v-4a79 79 0 0 0 23-6v12a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5Z"/></svg><span class="name">Business</span><span class="sub">Ideas &amp; ventures</span></a>
+<a class="tile" href="notion://www.notion.so/43034abc145080828dbef7b754028d6c" target="_blank" rel="noopener" aria-label="Open Growth in Notion"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M30 55C11 54 3 39 5 24c16-2 28 8 29 21 0-19 11-31 27-31 3 21-9 38-27 40v7h-4Z"/><path d="M31 29C20 19 23 10 31 3c9 8 11 17 0 26Z"/></svg><span class="name">Growth</span><span class="sub">Reading &amp; discovery</span></a>
+<a class="tile" href="notion://www.notion.so/43034abc145080c1a14ef175293dd273" target="_blank" rel="noopener" aria-label="Open Social in Notion"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="19" r="10"/><circle cx="12" cy="25" r="7"/><circle cx="52" cy="25" r="7"/><path d="M16 56V44a16 16 0 0 1 32 0v12ZM2 51V42a11 11 0 0 1 13-11l4 2c-6 5-8 10-8 18ZM53 51c0-8-2-13-8-18l4-2a11 11 0 0 1 13 11v9Z"/></svg><span class="name">Social</span><span class="sub">Family &amp; connection</span></a>
+<a class="tile" href="notion://www.notion.so/43034abc145080698eb7e0320ac51076" target="_blank" rel="noopener" aria-label="Open Health &amp; Wellness in Notion"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56 9 34C-7 18 13-1 27 12l5 5 5-5C51-1 71 18 55 34Z"/><path d="m12 31 12 0 5-10 7 21 5-11h11" fill="none" stroke="var(--background)" stroke-width="4" stroke-linejoin="round"/></svg><span class="name">Health &amp; Wellness</span><span class="sub">Energy &amp; balance</span></a>
+</div></nav></body></html>
